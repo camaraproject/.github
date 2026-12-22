@@ -87,7 +87,7 @@ If you are a **maintainer, codeowner, or release manager**, start with the follo
 - **[API Readiness Checklist](https://github.com/camaraproject/ReleaseManagement/blob/main/documentation/readiness/api-readiness-checklist.md)** (release requirements)
 - **[CAMARA wiki](https://lf-camaraproject.atlassian.net/wiki/spaces/CAM/overview)** pages for meta-release milestones and coordination
 
-Maintainers and codeowners declare the intended release in the `release-plan.yaml` file of their API repository, and the release automation creates the release from it. All Sync26 API releases were created this way. Milestones and cross-repository coordination of a meta-release are tracked in the wiki.
+Maintainers and codeowners declare the intended release in the `release-plan.yaml` file of their API repository, and the release automation creates the release from it. All Sync26 API releases were created this way. Milestones and cross-repository coordination of a meta-release are tracked in the [CAMARA wiki](https://lf-camaraproject.atlassian.net/wiki/x/AgDe).
 
 ---
 
