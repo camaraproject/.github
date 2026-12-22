@@ -5,8 +5,8 @@ Welcome to the GitHub of the CAMARA technical project. General information about
 ---
 
 > [!NOTE]
-> **Latest news:** CAMARA publishes a position on how network capabilities can enable **network-aware AI applications** using the Model Context Protocol (MCP).
-> **[CAMARA charts a path for network-aware AI applications with MCP](https://camaraproject.org/2026/01/12/camara-charts-a-path-for-network-aware-ai-applications-with-mcp/)**
+> **Latest news:** The **Sync26** meta-release is available, with **54 APIs** from 35 API repositories. 13 of the APIs are stable, three of them for the first time: KYC Match, Location Retrieval and Population Density Data.
+> **[Explore the Sync26 APIs](https://camaraproject.github.io/releases/meta-release.html?meta-release=Sync26)** · **[Sync26 in the CAMARA wiki](https://lf-camaraproject.atlassian.net/wiki/spaces/CAM/pages/268533761)**
 
 ---
 
@@ -38,13 +38,13 @@ Together, these are the recommended entry points for **visitors, architects, and
 
 If you already know which API you are interested in:
 
-Start with the **API Portfolio** and select the API (for implementation, use the latest meta-release, currently **Fall25**), then follow the link to the **API repository release** on GitHub, read the repository README and API documentation, and review the published OpenAPI and test specifications. If you are looking for live implementations offered by operators, see the **[GSMA Open Gateway operator map](https://open-gateway.gsma.com/map)**.
+Start with the **API Portfolio** and select the API (for implementation, use the latest meta-release, currently **[Sync26](https://camaraproject.github.io/releases/meta-release.html?meta-release=Sync26)**), then follow the link to the **API repository release** on GitHub, read the repository README and API documentation, and review the published OpenAPI and test specifications. If you are looking for live implementations offered by operators, see the **[GSMA Open Gateway operator map](https://open-gateway.gsma.com/map)**.
 
 If you are implementing an API, you may also need:
 - **[Security and Interoperability Profile](https://github.com/camaraproject/IdentityAndConsentManagement/blob/main/documentation/CAMARA-Security-Interoperability.md)** and **[Access and User Consent Management](https://github.com/camaraproject/IdentityAndConsentManagement/blob/main/documentation/CAMARA-API-access-and-user-consent.md)** (Identity & Consent Management)
 - **[CAMARA API Design Guide](https://github.com/camaraproject/Commonalities/blob/main/documentation/CAMARA-API-Design-Guide.md)** and further documents such as the **[API Testing Guidelines](https://github.com/camaraproject/Commonalities/blob/main/documentation/API-Testing-Guidelines.md)** in the **[Commonalities](https://github.com/camaraproject/Commonalities)** repository
 
-These documents are maintained by the respective working groups and apply across APIs. When implementing an API from a specific meta-release, use the corresponding release of these documents.
+These documents are maintained by the respective working groups and apply across APIs. When implementing an API from a specific meta-release, use the corresponding release of these documents. For Sync26 these are **[Commonalities r4.4](https://github.com/camaraproject/Commonalities/tree/r4.4/documentation)** and **[Identity and Consent Management r4.2](https://github.com/camaraproject/IdentityAndConsentManagement/tree/r4.2/documentation)**.
 
 ---
 
@@ -83,11 +83,11 @@ Each repository contains its own README; contribution guidance is typically foun
 
 If you are a **maintainer, codeowner, or release manager**, start with the following entry points:
 
-- **[API Release Guidelines](https://github.com/camaraproject/ReleaseManagement/blob/main/documentation/API_Release_Guidelines.md)** (release process and rules)
-- **[API Readiness Checklist](https://github.com/camaraproject/ReleaseManagement/blob/main/documentation/API-Readiness-Checklist.md)** (release requirements)
+- **[Release Process Documentation](https://github.com/camaraproject/ReleaseManagement/blob/main/documentation/README.md)** (release process and rules)
+- **[API Readiness Checklist](https://github.com/camaraproject/ReleaseManagement/blob/main/documentation/readiness/api-readiness-checklist.md)** (release requirements)
 - **[CAMARA wiki](https://lf-camaraproject.atlassian.net/wiki/spaces/CAM/overview)** pages for meta-release milestones and coordination
 
-Release coordination and cross-repository status tracking are currently handled through the wiki (as used for the Fall25 meta-release). As the new release process is rolled out, maintainers and codeowners will increasingly declare release intent via `release-plan.yaml`, with automation taking over much of the manual tracking, while the authoritative rules continue to live in GitHub repositories.
+Maintainers and codeowners declare the intended release in the `release-plan.yaml` file of their API repository, and the release automation creates the release from it. All Sync26 API releases were created this way. Milestones and cross-repository coordination of a meta-release are tracked in the [CAMARA wiki](https://lf-camaraproject.atlassian.net/wiki/x/AgDe).
 
 ---
 
